@@ -1,0 +1,2819 @@
+[
+  {
+    "rank": "1",
+    "player": "Seinosuke Shiokawa",
+    "country": "JP",
+    "deck_name": "Gardevoir Jellicent",
+    "list_url": "https://limitlesstcg.com/decks/list/22581",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22581",
+      "pokemon": [
+        {
+          "name": "Ralts",
+          "count": "3"
+        },
+        {
+          "name": "Kirlia",
+          "count": "1"
+        },
+        {
+          "name": "Gardevoir ex",
+          "count": "2"
+        },
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Frillish",
+          "count": "2"
+        },
+        {
+          "name": "Jellicent ex",
+          "count": "1"
+        },
+        {
+          "name": "Scream Tail",
+          "count": "1"
+        },
+        {
+          "name": "Mega Diancie ex",
+          "count": "1"
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Mew ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Professor's Research",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "3"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "2"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        },
+        {
+          "name": "Mystery Garden",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Darkness Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Yugo Kobuchi",
+    "country": "JP",
+    "deck_name": "Mega Absol Box",
+    "list_url": "https://limitlesstcg.com/decks/list/22582",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22582",
+      "pokemon": [
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Mega Absol ex",
+          "count": "2"
+        },
+        {
+          "name": "Mega Kangaskhan ex",
+          "count": "2"
+        },
+        {
+          "name": "Cornerstone Mask Ogerpon ex",
+          "count": "2"
+        },
+        {
+          "name": "Yveltal",
+          "count": "1"
+        },
+        {
+          "name": "Pecharunt ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Psyduck",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Arven",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "4"
+        },
+        {
+          "name": "Penny",
+          "count": "3"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "2"
+        },
+        {
+          "name": "Iono",
+          "count": "2"
+        },
+        {
+          "name": "Ciphermaniac's Codebreaking",
+          "count": "2"
+        },
+        {
+          "name": "Pokégear 3.0",
+          "count": "3"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "1"
+        },
+        {
+          "name": "Energy Switch",
+          "count": "1"
+        },
+        {
+          "name": "Precious Trolley",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "2"
+        },
+        {
+          "name": "Technical Machine: Turbo Energize",
+          "count": "2"
+        },
+        {
+          "name": "Lively Stadium",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "6"
+        },
+        {
+          "name": "Mist Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Energy",
+          "count": "2"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "3",
+    "player": "Maito Akaishi",
+    "country": "JP",
+    "deck_name": "Mega Absol Box",
+    "list_url": "https://limitlesstcg.com/decks/list/22583",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22583",
+      "pokemon": [
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Mega Absol ex",
+          "count": "2"
+        },
+        {
+          "name": "Mega Kangaskhan ex",
+          "count": "2"
+        },
+        {
+          "name": "Cornerstone Mask Ogerpon ex",
+          "count": "2"
+        },
+        {
+          "name": "Yveltal",
+          "count": "1"
+        },
+        {
+          "name": "Pecharunt ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Psyduck",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Arven",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "3"
+        },
+        {
+          "name": "Penny",
+          "count": "2"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "2"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "3"
+        },
+        {
+          "name": "Pokégear 3.0",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "2"
+        },
+        {
+          "name": "Energy Switch",
+          "count": "2"
+        },
+        {
+          "name": "Precious Trolley",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "2"
+        },
+        {
+          "name": "Technical Machine: Turbo Energize",
+          "count": "2"
+        },
+        {
+          "name": "Town Store",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "6"
+        },
+        {
+          "name": "Mist Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Energy",
+          "count": "2"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "4",
+    "player": "Katsuya Kisaki",
+    "country": "JP",
+    "deck_name": "Crustle",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Rin Yamashita",
+    "country": "JP",
+    "deck_name": "Raging Bolt Ogerpon",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Hayato Takaoka",
+    "country": "JP",
+    "deck_name": "Charizard Noctowl",
+    "list_url": "https://limitlesstcg.com/decks/list/22584",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22584",
+      "pokemon": [
+        {
+          "name": "Hoothoot",
+          "count": "4"
+        },
+        {
+          "name": "Noctowl",
+          "count": "3"
+        },
+        {
+          "name": "Charmander",
+          "count": "2"
+        },
+        {
+          "name": "Charmander",
+          "count": "1"
+        },
+        {
+          "name": "Charmeleon",
+          "count": "1"
+        },
+        {
+          "name": "Charizard ex",
+          "count": "2"
+        },
+        {
+          "name": "Wellspring Mask Ogerpon ex",
+          "count": "2"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "1"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Fan Rotom",
+          "count": "2"
+        },
+        {
+          "name": "Pidgey",
+          "count": "1"
+        },
+        {
+          "name": "Pidgeot ex",
+          "count": "1"
+        },
+        {
+          "name": "Ditto",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Pecharunt ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Dawn",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "1"
+        },
+        {
+          "name": "Iono",
+          "count": "1"
+        },
+        {
+          "name": "Crispin",
+          "count": "1"
+        },
+        {
+          "name": "Briar",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "3"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Sparkling Crystal",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Area Zero Underdepths",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "5"
+        },
+        {
+          "name": "Water Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "7",
+    "player": "Yuta Sato",
+    "country": "JP",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Kyosuke Yagi",
+    "country": "JP",
+    "deck_name": "Gardevoir Jellicent",
+    "list_url": "https://limitlesstcg.com/decks/list/22599",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22599",
+      "pokemon": [
+        {
+          "name": "Ralts",
+          "count": "3"
+        },
+        {
+          "name": "Kirlia",
+          "count": "2"
+        },
+        {
+          "name": "Gardevoir ex",
+          "count": "2"
+        },
+        {
+          "name": "Frillish",
+          "count": "3"
+        },
+        {
+          "name": "Jellicent ex",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Scream Tail",
+          "count": "1"
+        },
+        {
+          "name": "Mega Diancie ex",
+          "count": "1"
+        },
+        {
+          "name": "Mew ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Arven",
+          "count": "2"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "3"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        },
+        {
+          "name": "Mystery Garden",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Darkness Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "9",
+    "player": "Yuki Koike",
+    "country": "JP",
+    "deck_name": "Raging Bolt Ogerpon",
+    "list_url": "https://limitlesstcg.com/decks/list/22590",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22590",
+      "pokemon": [
+        {
+          "name": "Hoothoot",
+          "count": "3"
+        },
+        {
+          "name": "Noctowl",
+          "count": "3"
+        },
+        {
+          "name": "Teal Mask Ogerpon ex",
+          "count": "3"
+        },
+        {
+          "name": "Raging Bolt ex",
+          "count": "2"
+        },
+        {
+          "name": "Fan Rotom",
+          "count": "2"
+        },
+        {
+          "name": "Raging Bolt",
+          "count": "1"
+        },
+        {
+          "name": "Koraidon",
+          "count": "1"
+        },
+        {
+          "name": "Iron Leaves ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Squawkabilly ex",
+          "count": "1"
+        },
+        {
+          "name": "Chien-Pao",
+          "count": "1"
+        },
+        {
+          "name": "Ditto",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sada's Vitality",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Crispin",
+          "count": "1"
+        },
+        {
+          "name": "Iono",
+          "count": "1"
+        },
+        {
+          "name": "Judge",
+          "count": "1"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "3"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Superior Energy Retrieval",
+          "count": "1"
+        },
+        {
+          "name": "Energy Switch",
+          "count": "1"
+        },
+        {
+          "name": "Prime Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Area Zero Underdepths",
+          "count": "3"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Grass Energy",
+          "count": "6"
+        },
+        {
+          "name": "Lightning Energy",
+          "count": "3"
+        },
+        {
+          "name": "Fighting Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "10",
+    "player": "Kaoru Inomata",
+    "country": "JP",
+    "deck_name": "Dragapult Dusknoir",
+    "list_url": "https://limitlesstcg.com/decks/list/22381",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22381",
+      "pokemon": [
+        {
+          "name": "Dreepy",
+          "count": "4"
+        },
+        {
+          "name": "Drakloak",
+          "count": "4"
+        },
+        {
+          "name": "Dragapult ex",
+          "count": "3"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "2"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "2"
+        },
+        {
+          "name": "Hawlucha",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Dawn",
+          "count": "2"
+        },
+        {
+          "name": "Hilda",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "1"
+        },
+        {
+          "name": "Jamming Tower",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Luminous Energy",
+          "count": "3"
+        },
+        {
+          "name": "Psychic Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fire Energy",
+          "count": "1"
+        },
+        {
+          "name": "Neo Upper Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "11",
+    "player": "Teppei Haraguchi",
+    "country": "JP",
+    "deck_name": "Charizard Pidgeot",
+    "list_url": "https://limitlesstcg.com/decks/list/22593",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22593",
+      "pokemon": [
+        {
+          "name": "Charmander",
+          "count": "3"
+        },
+        {
+          "name": "Charmander",
+          "count": "1"
+        },
+        {
+          "name": "Charmeleon",
+          "count": "2"
+        },
+        {
+          "name": "Charmeleon",
+          "count": "1"
+        },
+        {
+          "name": "Charizard ex",
+          "count": "2"
+        },
+        {
+          "name": "Mega Charizard X ex",
+          "count": "1"
+        },
+        {
+          "name": "Pidgey",
+          "count": "2"
+        },
+        {
+          "name": "Pidgeotto",
+          "count": "1"
+        },
+        {
+          "name": "Pidgeot ex",
+          "count": "2"
+        },
+        {
+          "name": "Chi-Yu",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Psyduck",
+          "count": "1"
+        },
+        {
+          "name": "Tatsugiri",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Arven",
+          "count": "4"
+        },
+        {
+          "name": "Dawn",
+          "count": "3"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "3"
+        },
+        {
+          "name": "Iono",
+          "count": "2"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "2"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Evolution",
+          "count": "2"
+        },
+        {
+          "name": "Maximum Belt",
+          "count": "1"
+        },
+        {
+          "name": "Battle Cage",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "7"
+        },
+        {
+          "name": "Jet Energy",
+          "count": "2"
+        },
+        {
+          "name": "Mist Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "12",
+    "player": "Takumi Matsumoto",
+    "country": "JP",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "13",
+    "player": "Takuya Shomura",
+    "country": "JP",
+    "deck_name": "Gholdengo Lunatone",
+    "list_url": null
+  },
+  {
+    "rank": "14",
+    "player": "Masataka Kashii",
+    "country": "JP",
+    "deck_name": "Grimmsnarl Froslass",
+    "list_url": "https://limitlesstcg.com/decks/list/22587",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22587",
+      "pokemon": [
+        {
+          "name": "Munkidori",
+          "count": "4"
+        },
+        {
+          "name": "Marnie's Impidimp",
+          "count": "3"
+        },
+        {
+          "name": "Marnie's Morgrem",
+          "count": "2"
+        },
+        {
+          "name": "Marnie's Grimmsnarl ex",
+          "count": "2"
+        },
+        {
+          "name": "Snorunt",
+          "count": "3"
+        },
+        {
+          "name": "Froslass",
+          "count": "3"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "1"
+        },
+        {
+          "name": "Tatsugiri",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Arven",
+          "count": "4"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "3"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "1"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "3"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "2"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "1"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Evolution",
+          "count": "2"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Spikemuth Gym",
+          "count": "3"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "9"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "15",
+    "player": "Tomoya Miyake",
+    "country": "JP",
+    "deck_name": "Dragapult Dusknoir",
+    "list_url": "https://limitlesstcg.com/decks/list/22591",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22591",
+      "pokemon": [
+        {
+          "name": "Dreepy",
+          "count": "4"
+        },
+        {
+          "name": "Drakloak",
+          "count": "4"
+        },
+        {
+          "name": "Dragapult ex",
+          "count": "2"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "2"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "2"
+        },
+        {
+          "name": "Hawlucha",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Hilda",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Jamming Tower",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Luminous Energy",
+          "count": "3"
+        },
+        {
+          "name": "Psychic Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fire Energy",
+          "count": "1"
+        },
+        {
+          "name": "Neo Upper Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "16",
+    "player": "Takumi Hara",
+    "country": "JP",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "17",
+    "player": "Richi Kinjo",
+    "country": "JP",
+    "deck_name": "Grimmsnarl Froslass",
+    "list_url": null
+  },
+  {
+    "rank": "18",
+    "player": "Ayano Kitagawa",
+    "country": "JP",
+    "deck_name": "Gardevoir Jellicent",
+    "list_url": "https://limitlesstcg.com/decks/list/22597",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22597",
+      "pokemon": [
+        {
+          "name": "Ralts",
+          "count": "3"
+        },
+        {
+          "name": "Kirlia",
+          "count": "2"
+        },
+        {
+          "name": "Gardevoir ex",
+          "count": "2"
+        },
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Frillish",
+          "count": "2"
+        },
+        {
+          "name": "Jellicent ex",
+          "count": "1"
+        },
+        {
+          "name": "Scream Tail",
+          "count": "1"
+        },
+        {
+          "name": "Mega Diancie ex",
+          "count": "1"
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "count": "1"
+        },
+        {
+          "name": "Mew ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Arven",
+          "count": "2"
+        },
+        {
+          "name": "Professor's Research",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Evolution",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Mystery Garden",
+          "count": "2"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Darkness Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "19",
+    "player": "Reo Yamada",
+    "country": "JP",
+    "deck_name": "Gardevoir Jellicent",
+    "list_url": "https://limitlesstcg.com/decks/list/22585",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22585",
+      "pokemon": [
+        {
+          "name": "Ralts",
+          "count": "3"
+        },
+        {
+          "name": "Kirlia",
+          "count": "1"
+        },
+        {
+          "name": "Gardevoir ex",
+          "count": "2"
+        },
+        {
+          "name": "Munkidori",
+          "count": "3"
+        },
+        {
+          "name": "Frillish",
+          "count": "2"
+        },
+        {
+          "name": "Jellicent ex",
+          "count": "1"
+        },
+        {
+          "name": "Scream Tail",
+          "count": "1"
+        },
+        {
+          "name": "Mega Diancie ex",
+          "count": "1"
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Mew ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Professor's Research",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "3"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "3"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        },
+        {
+          "name": "Mystery Garden",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Darkness Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "20",
+    "player": "Ryosuke Yamamoto",
+    "country": "JP",
+    "deck_name": "Dragapult Dusknoir",
+    "list_url": "https://limitlesstcg.com/decks/list/20664",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/20664",
+      "pokemon": [
+        {
+          "name": "Dreepy",
+          "count": "4"
+        },
+        {
+          "name": "Drakloak",
+          "count": "4"
+        },
+        {
+          "name": "Dragapult ex",
+          "count": "3"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "2"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "2"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "1"
+        },
+        {
+          "name": "Hawlucha",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "3"
+        },
+        {
+          "name": "Hilda",
+          "count": "2"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Jamming Tower",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Luminous Energy",
+          "count": "3"
+        },
+        {
+          "name": "Psychic Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fire Energy",
+          "count": "1"
+        },
+        {
+          "name": "Neo Upper Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "21",
+    "player": "Gen Takamatsu",
+    "country": "JP",
+    "deck_name": "Raging Bolt Ogerpon",
+    "list_url": "https://limitlesstcg.com/decks/list/22596",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22596",
+      "pokemon": [
+        {
+          "name": "Raging Bolt ex",
+          "count": "4"
+        },
+        {
+          "name": "Teal Mask Ogerpon ex",
+          "count": "3"
+        },
+        {
+          "name": "Latias ex",
+          "count": "2"
+        },
+        {
+          "name": "Mega Kangaskhan ex",
+          "count": "1"
+        },
+        {
+          "name": "Squawkabilly ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Iron Leaves ex",
+          "count": "1"
+        },
+        {
+          "name": "Raging Bolt",
+          "count": "1"
+        },
+        {
+          "name": "Iron Bundle",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sada's Vitality",
+          "count": "4"
+        },
+        {
+          "name": "Crispin",
+          "count": "3"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Iono",
+          "count": "1"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Pokégear 3.0",
+          "count": "3"
+        },
+        {
+          "name": "Energy Retrieval",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Pal Pad",
+          "count": "1"
+        },
+        {
+          "name": "Prime Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Bravery Charm",
+          "count": "2"
+        },
+        {
+          "name": "Area Zero Underdepths",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Grass Energy",
+          "count": "6"
+        },
+        {
+          "name": "Fighting Energy",
+          "count": "3"
+        },
+        {
+          "name": "Lightning Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "22",
+    "player": "Takuya Hirota",
+    "country": "JP",
+    "deck_name": "Froslass Munkidori",
+    "list_url": null
+  },
+  {
+    "rank": "23",
+    "player": "Takuto Monden",
+    "country": "JP",
+    "deck_name": "N's Zoroark",
+    "list_url": "https://limitlesstcg.com/decks/list/22594",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22594",
+      "pokemon": [
+        {
+          "name": "N's Zorua",
+          "count": "4"
+        },
+        {
+          "name": "N's Zoroark ex",
+          "count": "4"
+        },
+        {
+          "name": "Munkidori",
+          "count": "2"
+        },
+        {
+          "name": "N's Zekrom",
+          "count": "2"
+        },
+        {
+          "name": "N's Reshiram",
+          "count": "1"
+        },
+        {
+          "name": "Yveltal",
+          "count": "1"
+        },
+        {
+          "name": "Pecharunt ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Psyduck",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Cyrano",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "3"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Arven",
+          "count": "1"
+        },
+        {
+          "name": "Janine's Secret Art",
+          "count": "1"
+        },
+        {
+          "name": "Xerosic's Machinations",
+          "count": "1"
+        },
+        {
+          "name": "Eri",
+          "count": "1"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "1"
+        },
+        {
+          "name": "Black Belt's Training",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Energy Switch",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "2"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "N's PP Up",
+          "count": "1"
+        },
+        {
+          "name": "Pal Pad",
+          "count": "1"
+        },
+        {
+          "name": "Tool Scrapper",
+          "count": "1"
+        },
+        {
+          "name": "Binding Mochi",
+          "count": "2"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Hero's Cape",
+          "count": "1"
+        },
+        {
+          "name": "Artazon",
+          "count": "2"
+        },
+        {
+          "name": "Team Rocket's Watchtower",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "7"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "24",
+    "player": "Kazuki Inoue",
+    "country": "JP",
+    "deck_name": "Gholdengo Lunatone",
+    "list_url": "https://limitlesstcg.com/decks/list/22589",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22589",
+      "pokemon": [
+        {
+          "name": "Gimmighoul",
+          "count": "4"
+        },
+        {
+          "name": "Gholdengo ex",
+          "count": "4"
+        },
+        {
+          "name": "Solrock",
+          "count": "3"
+        },
+        {
+          "name": "Lunatone",
+          "count": "2"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Hop's Cramorant",
+          "count": "1"
+        },
+        {
+          "name": "Hawlucha",
+          "count": "1"
+        },
+        {
+          "name": "Psyduck",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Boss's Orders",
+          "count": "4"
+        },
+        {
+          "name": "Ciphermaniac's Codebreaking",
+          "count": "2"
+        },
+        {
+          "name": "Professor Turo's Scenario",
+          "count": "2"
+        },
+        {
+          "name": "Lana's Aid",
+          "count": "1"
+        },
+        {
+          "name": "Superior Energy Retrieval",
+          "count": "4"
+        },
+        {
+          "name": "Fighting Gong",
+          "count": "4"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "3"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Picnic Basket",
+          "count": "1"
+        },
+        {
+          "name": "Switch",
+          "count": "1"
+        },
+        {
+          "name": "Prime Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Vitality Band",
+          "count": "1"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fighting Energy",
+          "count": "8"
+        },
+        {
+          "name": "Metal Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "25",
+    "player": "Kojiro Nakano",
+    "country": "JP",
+    "deck_name": "Dragapult Dusknoir",
+    "list_url": null
+  },
+  {
+    "rank": "26",
+    "player": "Yasuhiro Mitsuda",
+    "country": "JP",
+    "deck_name": "Charizard Pidgeot",
+    "list_url": null
+  },
+  {
+    "rank": "27",
+    "player": "Naoki Higuchi",
+    "country": "JP",
+    "deck_name": "Dragapult Dusknoir",
+    "list_url": "https://limitlesstcg.com/decks/list/22588",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22588",
+      "pokemon": [
+        {
+          "name": "Dreepy",
+          "count": "4"
+        },
+        {
+          "name": "Drakloak",
+          "count": "4"
+        },
+        {
+          "name": "Dragapult ex",
+          "count": "3"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "2"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "2"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "1"
+        },
+        {
+          "name": "Hawlucha",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Professor's Research",
+          "count": "2"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Dawn",
+          "count": "1"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "3"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Jamming Tower",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Luminous Energy",
+          "count": "3"
+        },
+        {
+          "name": "Psychic Energy",
+          "count": "2"
+        },
+        {
+          "name": "Fire Energy",
+          "count": "1"
+        },
+        {
+          "name": "Neo Upper Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "28",
+    "player": "Shintaro Ito",
+    "country": "JP",
+    "deck_name": "Gholdengo Lunatone",
+    "list_url": null
+  },
+  {
+    "rank": "29",
+    "player": "Kou Ishihara",
+    "country": "JP",
+    "deck_name": "Grimmsnarl Froslass",
+    "list_url": "https://limitlesstcg.com/decks/list/22595",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22595",
+      "pokemon": [
+        {
+          "name": "Munkidori",
+          "count": "4"
+        },
+        {
+          "name": "Marnie's Impidimp",
+          "count": "3"
+        },
+        {
+          "name": "Marnie's Morgrem",
+          "count": "2"
+        },
+        {
+          "name": "Marnie's Grimmsnarl ex",
+          "count": "2"
+        },
+        {
+          "name": "Snorunt",
+          "count": "3"
+        },
+        {
+          "name": "Froslass",
+          "count": "2"
+        },
+        {
+          "name": "Bloodmoon Ursaluna ex",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "1"
+        },
+        {
+          "name": "Tatsugiri",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Arven",
+          "count": "4"
+        },
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "4"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "3"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "1"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "1"
+        },
+        {
+          "name": "Secret Box",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Evolution",
+          "count": "2"
+        },
+        {
+          "name": "Technical Machine: Devolution",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Spikemuth Gym",
+          "count": "2"
+        },
+        {
+          "name": "Artazon",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "8"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "30",
+    "player": "Kyohei Handa",
+    "country": "JP",
+    "deck_name": "Greninja",
+    "list_url": "https://limitlesstcg.com/decks/list/22598",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22598",
+      "pokemon": [
+        {
+          "name": "Froakie",
+          "count": "3"
+        },
+        {
+          "name": "Frogadier",
+          "count": "2"
+        },
+        {
+          "name": "Greninja ex",
+          "count": "2"
+        },
+        {
+          "name": "Pidgey",
+          "count": "2"
+        },
+        {
+          "name": "Pidgeotto",
+          "count": "1"
+        },
+        {
+          "name": "Pidgeot ex",
+          "count": "2"
+        },
+        {
+          "name": "Duskull",
+          "count": "2"
+        },
+        {
+          "name": "Dusclops",
+          "count": "1"
+        },
+        {
+          "name": "Dusknoir",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Colress's Tenacity",
+          "count": "3"
+        },
+        {
+          "name": "Iono",
+          "count": "2"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Hilda",
+          "count": "2"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Switch",
+          "count": "1"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Crisis Punch",
+          "count": "1"
+        },
+        {
+          "name": "Grand Tree",
+          "count": "1"
+        },
+        {
+          "name": "Town Store",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Water Energy",
+          "count": "5"
+        },
+        {
+          "name": "Ignition Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "31",
+    "player": "Keita Tsukimoto",
+    "country": "JP",
+    "deck_name": "Tera Box",
+    "list_url": "https://limitlesstcg.com/decks/list/22586",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22586",
+      "pokemon": [
+        {
+          "name": "Hoothoot",
+          "count": "3"
+        },
+        {
+          "name": "Hoothoot",
+          "count": "1"
+        },
+        {
+          "name": "Noctowl",
+          "count": "4"
+        },
+        {
+          "name": "Wellspring Mask Ogerpon ex",
+          "count": "2"
+        },
+        {
+          "name": "Teal Mask Ogerpon ex",
+          "count": "2"
+        },
+        {
+          "name": "Fan Rotom",
+          "count": "2"
+        },
+        {
+          "name": "Mega Kangaskhan ex",
+          "count": "1"
+        },
+        {
+          "name": "Iron Leaves ex",
+          "count": "1"
+        },
+        {
+          "name": "Lillie's Clefairy ex",
+          "count": "1"
+        },
+        {
+          "name": "Roaring Moon ex",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        },
+        {
+          "name": "Mew ex",
+          "count": "1"
+        },
+        {
+          "name": "Latias ex",
+          "count": "1"
+        },
+        {
+          "name": "Ditto",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Crispin",
+          "count": "2"
+        },
+        {
+          "name": "N's Plan",
+          "count": "2"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "4"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "2"
+        },
+        {
+          "name": "Night Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Glass Trumpet",
+          "count": "2"
+        },
+        {
+          "name": "Earthen Vessel",
+          "count": "2"
+        },
+        {
+          "name": "Energy Switch",
+          "count": "2"
+        },
+        {
+          "name": "Prime Catcher",
+          "count": "1"
+        },
+        {
+          "name": "Vitality Band",
+          "count": "1"
+        },
+        {
+          "name": "Area Zero Underdepths",
+          "count": "3"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Grass Energy",
+          "count": "4"
+        },
+        {
+          "name": "Water Energy",
+          "count": "2"
+        },
+        {
+          "name": "Darkness Energy",
+          "count": "2"
+        },
+        {
+          "name": "Psychic Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "32",
+    "player": "Kensuke Yamamoto",
+    "country": "JP",
+    "deck_name": "Dragapult Charizard",
+    "list_url": "https://limitlesstcg.com/decks/list/22592",
+    "cards": {
+      "url": "https://limitlesstcg.com/decks/list/22592",
+      "pokemon": [
+        {
+          "name": "Dreepy",
+          "count": "4"
+        },
+        {
+          "name": "Drakloak",
+          "count": "4"
+        },
+        {
+          "name": "Dragapult ex",
+          "count": "2"
+        },
+        {
+          "name": "Charmander",
+          "count": "3"
+        },
+        {
+          "name": "Charmeleon",
+          "count": "1"
+        },
+        {
+          "name": "Charizard ex",
+          "count": "2"
+        },
+        {
+          "name": "Chi-Yu",
+          "count": "1"
+        },
+        {
+          "name": "Budew",
+          "count": "1"
+        },
+        {
+          "name": "Munkidori",
+          "count": "1"
+        },
+        {
+          "name": "Fezandipiti ex",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Lillie's Determination",
+          "count": "4"
+        },
+        {
+          "name": "Iono",
+          "count": "3"
+        },
+        {
+          "name": "Arven",
+          "count": "3"
+        },
+        {
+          "name": "Boss's Orders",
+          "count": "2"
+        },
+        {
+          "name": "Buddy-Buddy Poffin",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "2"
+        },
+        {
+          "name": "Counter Catcher",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "2"
+        },
+        {
+          "name": "Unfair Stamp",
+          "count": "1"
+        },
+        {
+          "name": "Air Balloon",
+          "count": "1"
+        },
+        {
+          "name": "Technical Machine: Evolution",
+          "count": "1"
+        },
+        {
+          "name": "Jamming Tower",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "5"
+        },
+        {
+          "name": "Luminous Energy",
+          "count": "4"
+        }
+      ]
+    }
+  }
+]

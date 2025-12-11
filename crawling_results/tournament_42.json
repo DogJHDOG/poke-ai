@@ -1,0 +1,558 @@
+[
+  {
+    "rank": "1",
+    "player": "Daniel Altavilla",
+    "country": "US",
+    "deck_name": "Zoroark Drampa",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Christian Cruz Esquivel",
+    "country": "MX",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Xander Pero",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Alex Krekeler",
+    "country": "US",
+    "deck_name": "Greninja",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Azul Garcia Griego",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Rahul Reddy",
+    "country": "US",
+    "deck_name": "Vespiquen Zoroark",
+    "list_url": "https://limitlesstcg.com/decks/list/51",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Combee",
+          "count": "4"
+        },
+        {
+          "name": "Vespiquen",
+          "count": "4"
+        },
+        {
+          "name": "Zorua",
+          "count": "2"
+        },
+        {
+          "name": "Zoroark",
+          "count": "2"
+        },
+        {
+          "name": "Unown",
+          "count": "4"
+        },
+        {
+          "name": "Klefki",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Eevee",
+          "count": "1"
+        },
+        {
+          "name": "Eevee",
+          "count": "1"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Vaporeon",
+          "count": "1"
+        },
+        {
+          "name": "Oranguru",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "N",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Acro Bike",
+          "count": "4"
+        },
+        {
+          "name": "Special Charge",
+          "count": "2"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "1"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Choice Band",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "7",
+    "player": "Ryan Allred",
+    "country": "US",
+    "deck_name": "Volcanion",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Eder Jarillo Soto",
+    "country": "MX",
+    "deck_name": "Vespiquen",
+    "list_url": null
+  },
+  {
+    "rank": "9",
+    "player": "Jherrffy Michelle De Dios Gonzalez",
+    "country": "MX",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "10",
+    "player": "Sean Lyden",
+    "country": "US",
+    "deck_name": "Tapu Bulu Vikavolt",
+    "list_url": null
+  },
+  {
+    "rank": "11",
+    "player": "Brad Curcio",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "12",
+    "player": "Jose Roberto Cabriales de Hoyos",
+    "country": "MX",
+    "deck_name": "Tapu Bulu Vikavolt",
+    "list_url": null
+  },
+  {
+    "rank": "13",
+    "player": "Noel Totomoch",
+    "country": "US",
+    "deck_name": "Gallade Octillery",
+    "list_url": "https://limitlesstcg.com/decks/list/13520",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Ralts",
+          "count": "4"
+        },
+        {
+          "name": "Kirlia",
+          "count": "2"
+        },
+        {
+          "name": "Gallade",
+          "count": "4"
+        },
+        {
+          "name": "Remoraid",
+          "count": "2"
+        },
+        {
+          "name": "Octillery",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Koko",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Mallow",
+          "count": "3"
+        },
+        {
+          "name": "Brigette",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "1"
+        },
+        {
+          "name": "Teammates",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Karen",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "4"
+        },
+        {
+          "name": "Rare Candy",
+          "count": "4"
+        },
+        {
+          "name": "Special Charge",
+          "count": "2"
+        },
+        {
+          "name": "Field Blower",
+          "count": "1"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "14",
+    "player": "Ryan Sabelhaus",
+    "country": "US",
+    "deck_name": "Vespiquen Zoroark",
+    "list_url": "https://limitlesstcg.com/decks/list/51",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Combee",
+          "count": "4"
+        },
+        {
+          "name": "Vespiquen",
+          "count": "4"
+        },
+        {
+          "name": "Zorua",
+          "count": "2"
+        },
+        {
+          "name": "Zoroark",
+          "count": "2"
+        },
+        {
+          "name": "Unown",
+          "count": "4"
+        },
+        {
+          "name": "Klefki",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Eevee",
+          "count": "1"
+        },
+        {
+          "name": "Eevee",
+          "count": "1"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Vaporeon",
+          "count": "1"
+        },
+        {
+          "name": "Oranguru",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "N",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Acro Bike",
+          "count": "4"
+        },
+        {
+          "name": "Special Charge",
+          "count": "2"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "1"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Choice Band",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "15",
+    "player": "Mario Lopez Cantu",
+    "country": "MX",
+    "deck_name": "Zoroark Drampa",
+    "list_url": null
+  },
+  {
+    "rank": "16",
+    "player": "Irving Xavier Garcia Aldana",
+    "country": "MX",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "17",
+    "player": "Juan Manuel Moya",
+    "country": "MX",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "18",
+    "player": "Hanzell Ivan Caballero Gutierrez",
+    "country": "MX",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "19",
+    "player": "Charles Larenas-Leach",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "20",
+    "player": "Antonio Cardoso",
+    "country": "MX",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "21",
+    "player": "Luis Guillermo Terreros Rosales",
+    "country": "MX",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "22",
+    "player": "Miguel Angel Ruiz",
+    "country": "US",
+    "deck_name": "Lurantis Tapu Bulu",
+    "list_url": null
+  },
+  {
+    "rank": "23",
+    "player": "Hector Emmanuel Meza Garibay",
+    "country": "MX",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "24",
+    "player": "John Kettler",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "25",
+    "player": "Zakary Krekeler",
+    "country": "US",
+    "deck_name": "Greninja",
+    "list_url": null
+  },
+  {
+    "rank": "26",
+    "player": "Angel Loya",
+    "country": "MX",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "27",
+    "player": "Miguel Angel Emir Alvizo Ortiz",
+    "country": "MX",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "28",
+    "player": "Jonathan Enrique Olguin Suarez",
+    "country": "MX",
+    "deck_name": "Greninja",
+    "list_url": null
+  },
+  {
+    "rank": "29",
+    "player": "Luis Alonso Corrales Salgado",
+    "country": "CR",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "30",
+    "player": "Aldo Espinosa de los Monteros Torres",
+    "country": "MX",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "31",
+    "player": "Manuel Valdez Garcia",
+    "country": "MX",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "32",
+    "player": "Aaron Tarbell",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume Ninetales",
+    "list_url": null
+  }
+]

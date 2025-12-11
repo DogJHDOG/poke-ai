@@ -1,0 +1,136 @@
+{
+  "id": 22011,
+  "url": "https://limitlesstcg.com/decks/list/22011",
+  "deck_name": "Charizard Noctowl",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Charmander",
+        "count": "2"
+      },
+      {
+        "name": "Charmander",
+        "count": "1"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "1"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Hoothoot",
+        "count": "3"
+      },
+      {
+        "name": "Noctowl",
+        "count": "3"
+      },
+      {
+        "name": "Pidgey",
+        "count": "1"
+      },
+      {
+        "name": "Pidgey",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "2"
+      },
+      {
+        "name": "Duskull",
+        "count": "2"
+      },
+      {
+        "name": "Dusclops",
+        "count": "1"
+      },
+      {
+        "name": "Dusknoir",
+        "count": "1"
+      },
+      {
+        "name": "Terapagos ex",
+        "count": "2"
+      },
+      {
+        "name": "Fan Rotom",
+        "count": "2"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      },
+      {
+        "name": "Klefki",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Dawn",
+        "count": "4"
+      },
+      {
+        "name": "Iono",
+        "count": "2"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "2"
+      },
+      {
+        "name": "Briar",
+        "count": "1"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Nest Ball",
+        "count": "4"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "4"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "1"
+      },
+      {
+        "name": "Super Rod",
+        "count": "1"
+      },
+      {
+        "name": "Night Stretcher",
+        "count": "1"
+      },
+      {
+        "name": "Prime Catcher",
+        "count": "1"
+      },
+      {
+        "name": "Area Zero Underdepths",
+        "count": "2"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "5"
+      },
+      {
+        "name": "Jet Energy",
+        "count": "2"
+      }
+    ]
+  }
+}

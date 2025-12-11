@@ -1,0 +1,144 @@
+{
+  "id": 22047,
+  "url": "https://limitlesstcg.com/decks/list/22047",
+  "deck_name": "Charizard Pidgeot",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Charmander",
+        "count": "3"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "2"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Pidgey",
+        "count": "2"
+      },
+      {
+        "name": "Pidgeotto",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeotto",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "2"
+      },
+      {
+        "name": "Psyduck",
+        "count": "1"
+      },
+      {
+        "name": "Shaymin",
+        "count": "1"
+      },
+      {
+        "name": "Chi-Yu",
+        "count": "1"
+      },
+      {
+        "name": "Munkidori",
+        "count": "1"
+      },
+      {
+        "name": "Gouging Fire ex",
+        "count": "1"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      },
+      {
+        "name": "Tatsugiri",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Lillie's Determination",
+        "count": "4"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "3"
+      },
+      {
+        "name": "Arven",
+        "count": "3"
+      },
+      {
+        "name": "Iono",
+        "count": "2"
+      },
+      {
+        "name": "Professor Turo's Scenario",
+        "count": "1"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "3"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "2"
+      },
+      {
+        "name": "Super Rod",
+        "count": "2"
+      },
+      {
+        "name": "Counter Catcher",
+        "count": "1"
+      },
+      {
+        "name": "Unfair Stamp",
+        "count": "1"
+      },
+      {
+        "name": "Energy Search",
+        "count": "1"
+      },
+      {
+        "name": "Technical Machine: Evolution",
+        "count": "2"
+      },
+      {
+        "name": "Artazon",
+        "count": "2"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "5"
+      },
+      {
+        "name": "Mist Energy",
+        "count": "2"
+      },
+      {
+        "name": "Darkness Energy",
+        "count": "1"
+      },
+      {
+        "name": "Jet Energy",
+        "count": "1"
+      }
+    ]
+  }
+}

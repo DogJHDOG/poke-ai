@@ -1,0 +1,140 @@
+{
+  "id": 22061,
+  "url": "https://limitlesstcg.com/decks/list/22061",
+  "deck_name": "Charizard Pidgeot",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Charmander",
+        "count": "3"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "2"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Pidgey",
+        "count": "2"
+      },
+      {
+        "name": "Pidgeotto",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "2"
+      },
+      {
+        "name": "Duskull",
+        "count": "2"
+      },
+      {
+        "name": "Dusclops",
+        "count": "1"
+      },
+      {
+        "name": "Dusknoir",
+        "count": "1"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      },
+      {
+        "name": "Tatsugiri",
+        "count": "1"
+      },
+      {
+        "name": "Klefki",
+        "count": "1"
+      },
+      {
+        "name": "Chi-Yu",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Lillie's Determination",
+        "count": "4"
+      },
+      {
+        "name": "Arven",
+        "count": "2"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "2"
+      },
+      {
+        "name": "Iono",
+        "count": "2"
+      },
+      {
+        "name": "Briar",
+        "count": "1"
+      },
+      {
+        "name": "Professor Turo's Scenario",
+        "count": "1"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "4"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "3"
+      },
+      {
+        "name": "Counter Catcher",
+        "count": "2"
+      },
+      {
+        "name": "Super Rod",
+        "count": "2"
+      },
+      {
+        "name": "Secret Box",
+        "count": "1"
+      },
+      {
+        "name": "Technical Machine: Evolution",
+        "count": "2"
+      },
+      {
+        "name": "Defiance Band",
+        "count": "1"
+      },
+      {
+        "name": "Mesagoza",
+        "count": "1"
+      },
+      {
+        "name": "Artazon",
+        "count": "1"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "5"
+      },
+      {
+        "name": "Jet Energy",
+        "count": "2"
+      }
+    ]
+  }
+}

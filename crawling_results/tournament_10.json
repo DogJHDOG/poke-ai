@@ -1,0 +1,234 @@
+[
+  {
+    "rank": "1",
+    "player": "Philip Schulz",
+    "country": "DE",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/148",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "3"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "1"
+        },
+        {
+          "name": "Silent Lab",
+          "count": "2"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "13"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Simon Eriksen",
+    "country": "DK",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Manuel Jorach",
+    "country": "AT",
+    "deck_name": "Volcanion",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Nico Alabas",
+    "country": "DE",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/144",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "1"
+        },
+        {
+          "name": "Jolteon-EX",
+          "count": "1"
+        },
+        {
+          "name": "Regice",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Rainbow Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "5",
+    "player": "Niels Pedersen",
+    "country": "DK",
+    "deck_name": "Darkrai Dragons",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Tommi Lahtela",
+    "country": "NO",
+    "deck_name": "Darkrai Dragons",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Hayder Al-Shemmari",
+    "country": "NO",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Jens Kudsk",
+    "country": "DK",
+    "deck_name": "Volcanion",
+    "list_url": null
+  }
+]

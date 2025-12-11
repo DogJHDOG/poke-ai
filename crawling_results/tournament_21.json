@@ -1,0 +1,162 @@
+[
+  {
+    "rank": "1",
+    "player": "Nathalia Godinho Fernandes",
+    "country": "BR",
+    "deck_name": "",
+    "list_url": "https://limitlesstcg.com/decks/list/4063",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Reshiram",
+          "count": "3"
+        },
+        {
+          "name": "Giratina-EX",
+          "count": "2"
+        },
+        {
+          "name": "Salamence-EX",
+          "count": "2"
+        },
+        {
+          "name": "Hydreigon-EX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Flareon-EX",
+          "count": "1"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        },
+        {
+          "name": "Oranguru",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "2"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "3"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "9"
+        },
+        {
+          "name": "Double Dragon Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Antonio Jardim",
+    "country": "BR",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Adriano Kanazawa",
+    "country": "BR",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Gabriel Pino Semedo",
+    "country": "BR",
+    "deck_name": "Yveltal Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Rafael Menezes",
+    "country": "BR",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Augusto Cesar Beringuer",
+    "country": "BR",
+    "deck_name": "Xerneas",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Thiago Giovannetti Marques Ricardo",
+    "country": "BR",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Felipe Longo",
+    "country": "BR",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  }
+]

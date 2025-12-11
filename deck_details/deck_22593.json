@@ -1,0 +1,136 @@
+{
+  "id": 22593,
+  "url": "https://limitlesstcg.com/decks/list/22593",
+  "deck_name": "Charizard Pidgeot",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Charmander",
+        "count": "3"
+      },
+      {
+        "name": "Charmander",
+        "count": "1"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "2"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "1"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Mega Charizard X ex",
+        "count": "1"
+      },
+      {
+        "name": "Pidgey",
+        "count": "2"
+      },
+      {
+        "name": "Pidgeotto",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "2"
+      },
+      {
+        "name": "Chi-Yu",
+        "count": "1"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      },
+      {
+        "name": "Psyduck",
+        "count": "1"
+      },
+      {
+        "name": "Tatsugiri",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Arven",
+        "count": "4"
+      },
+      {
+        "name": "Dawn",
+        "count": "3"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "3"
+      },
+      {
+        "name": "Iono",
+        "count": "2"
+      },
+      {
+        "name": "Lillie's Determination",
+        "count": "1"
+      },
+      {
+        "name": "Professor Turo's Scenario",
+        "count": "1"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "3"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "2"
+      },
+      {
+        "name": "Super Rod",
+        "count": "2"
+      },
+      {
+        "name": "Counter Catcher",
+        "count": "1"
+      },
+      {
+        "name": "Technical Machine: Evolution",
+        "count": "2"
+      },
+      {
+        "name": "Maximum Belt",
+        "count": "1"
+      },
+      {
+        "name": "Battle Cage",
+        "count": "2"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "7"
+      },
+      {
+        "name": "Jet Energy",
+        "count": "2"
+      },
+      {
+        "name": "Mist Energy",
+        "count": "1"
+      }
+    ]
+  }
+}

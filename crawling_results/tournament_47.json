@@ -1,0 +1,170 @@
+[
+  {
+    "rank": "1",
+    "player": "Tito Santoso",
+    "country": "ID",
+    "deck_name": "Solgaleo Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Adrian Velasco",
+    "country": "PH",
+    "deck_name": "Espeon Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/4138",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Eevee",
+          "count": "4"
+        },
+        {
+          "name": "Espeon-GX",
+          "count": "2"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Jolteon",
+          "count": "1"
+        },
+        {
+          "name": "Vaporeon",
+          "count": "1"
+        },
+        {
+          "name": "Trubbish",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        },
+        {
+          "name": "Oricorio",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "2"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "1"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "6"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "3",
+    "player": "Hendy Chrisyanto",
+    "country": "ID",
+    "deck_name": "Greninja",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Jit Min Lim",
+    "country": "SG",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Joey Ho",
+    "country": "SG",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Clifton Goh",
+    "country": "SG",
+    "deck_name": "Decidueye Vileplume Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Yee Wei Chun",
+    "country": "MY",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Yogie Surya",
+    "country": "ID",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  }
+]

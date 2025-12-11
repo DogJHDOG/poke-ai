@@ -1,0 +1,210 @@
+[
+  {
+    "rank": "1",
+    "player": "Seena Ghaziaskar",
+    "country": "US",
+    "deck_name": "Zoroark Drampa",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Michael Catron",
+    "country": "US",
+    "deck_name": "Volcanion",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Alexander Hamilton",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Abraham Morales",
+    "country": "US",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Christopher Schemanske",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Chris Derocher",
+    "country": "US",
+    "deck_name": "Mega Rayquaza",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Alex Schemanske",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Wesley Hollenberg",
+    "country": "US",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "9",
+    "player": "Jacob Lesage",
+    "country": "CA",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "10",
+    "player": "Benjamin Sauk",
+    "country": "US",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "11",
+    "player": "Cody Walinski",
+    "country": "US",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "12",
+    "player": "Zach Lesage",
+    "country": "CA",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "13",
+    "player": "James Mee",
+    "country": "US",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "14",
+    "player": "Xander Pero",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "15",
+    "player": "Zakary Krekeler",
+    "country": "US",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "16",
+    "player": "Caleb Gedemer",
+    "country": "US",
+    "deck_name": "Espeon Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/4739",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Eevee",
+          "count": "4"
+        },
+        {
+          "name": "Espeon-GX",
+          "count": "3"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Trubbish",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        },
+        {
+          "name": "Oricorio",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Pokémon Fan Club",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "4"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  }
+]

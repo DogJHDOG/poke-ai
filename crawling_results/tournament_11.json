@@ -1,0 +1,154 @@
+[
+  {
+    "rank": "1",
+    "player": "Simone Soldo",
+    "country": "IT",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Stefano Carta",
+    "country": "IT",
+    "deck_name": "Mega Mewtwo Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Martin Belohlavek",
+    "country": "CZ",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Alessandro Cremascoli",
+    "country": "IT",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Philipp Leciejewski",
+    "country": "DE",
+    "deck_name": "Volcanion",
+    "list_url": "https://limitlesstcg.com/decks/list/882",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Volcanion-EX",
+          "count": "4"
+        },
+        {
+          "name": "Volcanion",
+          "count": "3"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        },
+        {
+          "name": "Salamence-EX",
+          "count": "1"
+        },
+        {
+          "name": "Oranguru",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Fisherman",
+          "count": "1"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Energy Retrieval",
+          "count": "2"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "2"
+        },
+        {
+          "name": "Scorched Earth",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "6",
+    "player": "Joe Bernard",
+    "country": "GB",
+    "deck_name": "Mega Mewtwo",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Lucas Calzà",
+    "country": "IT",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Alex Dao",
+    "country": "GB",
+    "deck_name": "Darkrai",
+    "list_url": null
+  }
+]

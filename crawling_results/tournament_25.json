@@ -1,0 +1,166 @@
+[
+  {
+    "rank": "1",
+    "player": "Jordan Palmer",
+    "country": "AU",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": "https://limitlesstcg.com/decks/list/1300",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "count": "2"
+        },
+        {
+          "name": "Alolan Ninetales-GX",
+          "count": "1"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Koko",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        },
+        {
+          "name": "Espeon-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "1"
+        },
+        {
+          "name": "Skyla",
+          "count": "1"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "2"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "1"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Choice Band",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Daniel Ross-Brown",
+    "country": "AU",
+    "deck_name": "Tapu Bulu Vikavolt",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "James Goreing",
+    "country": "AU",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Brent Tonisson",
+    "country": "AU",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Andrew Tandianus",
+    "country": "AU",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Clifton Goh",
+    "country": "SG",
+    "deck_name": "Alolan Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Shaun Sewell",
+    "country": "AU",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Tito Santoso",
+    "country": "ID",
+    "deck_name": "Solgaleo Rayquaza",
+    "list_url": null
+  }
+]

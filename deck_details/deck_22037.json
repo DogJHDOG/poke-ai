@@ -1,0 +1,144 @@
+{
+  "id": 22037,
+  "url": "https://limitlesstcg.com/decks/list/22037",
+  "deck_name": "Charizard Pidgeot",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Hoothoot",
+        "count": "3"
+      },
+      {
+        "name": "Noctowl",
+        "count": "3"
+      },
+      {
+        "name": "Charmander",
+        "count": "2"
+      },
+      {
+        "name": "Charmander",
+        "count": "1"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "1"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Wellspring Mask Ogerpon ex",
+        "count": "2"
+      },
+      {
+        "name": "Fan Rotom",
+        "count": "2"
+      },
+      {
+        "name": "Pidgey",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "1"
+      },
+      {
+        "name": "Duskull",
+        "count": "1"
+      },
+      {
+        "name": "Dusknoir",
+        "count": "1"
+      },
+      {
+        "name": "Ditto",
+        "count": "1"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Dawn",
+        "count": "4"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "3"
+      },
+      {
+        "name": "Crispin",
+        "count": "2"
+      },
+      {
+        "name": "Iono",
+        "count": "1"
+      },
+      {
+        "name": "Professor Turo's Scenario",
+        "count": "1"
+      },
+      {
+        "name": "Briar",
+        "count": "1"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "4"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "2"
+      },
+      {
+        "name": "Tera Orb",
+        "count": "1"
+      },
+      {
+        "name": "Nest Ball",
+        "count": "1"
+      },
+      {
+        "name": "Super Rod",
+        "count": "1"
+      },
+      {
+        "name": "Counter Catcher",
+        "count": "1"
+      },
+      {
+        "name": "Sparkling Crystal",
+        "count": "1"
+      },
+      {
+        "name": "Area Zero Underdepths",
+        "count": "2"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "5"
+      },
+      {
+        "name": "Water Energy",
+        "count": "2"
+      },
+      {
+        "name": "Jet Energy",
+        "count": "2"
+      }
+    ]
+  }
+}

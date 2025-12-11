@@ -1,0 +1,158 @@
+[
+  {
+    "rank": "1",
+    "player": "Tristan Macek",
+    "country": "US",
+    "deck_name": "Yveltal Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Hector Hoyos",
+    "country": "PR",
+    "deck_name": "Vespiquen Zoroark",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Peter Kica",
+    "country": "US",
+    "deck_name": "Mega Rayquaza",
+    "list_url": "https://limitlesstcg.com/decks/list/324",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rayquaza-EX",
+          "count": "3"
+        },
+        {
+          "name": "M Rayquaza-EX",
+          "count": "3"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "4"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "2"
+        },
+        {
+          "name": "Dragonite-EX",
+          "count": "2"
+        },
+        {
+          "name": "Volcanion-EX",
+          "count": "1"
+        },
+        {
+          "name": "Salamence-EX",
+          "count": "1"
+        },
+        {
+          "name": "Jirachi",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "3"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "2"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Mega Turbo",
+          "count": "3"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Rayquaza Spirit Link",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "4"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "4",
+    "player": "Rahul Reddy",
+    "country": "US",
+    "deck_name": "Vespiquen Zoroark",
+    "list_url": null
+  },
+  {
+    "rank": "5",
+    "player": "Michael Canaves",
+    "country": "US",
+    "deck_name": "Yveltal Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Emmanuel Carlo Alvarez",
+    "country": "PR",
+    "deck_name": "Mega Mewtwo",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Eric Gansman",
+    "country": "US",
+    "deck_name": "Quad Lapras",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Jose Sola",
+    "country": "PR",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  }
+]

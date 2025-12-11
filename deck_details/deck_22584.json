@@ -1,0 +1,152 @@
+{
+  "id": 22584,
+  "url": "https://limitlesstcg.com/decks/list/22584",
+  "deck_name": "Charizard Pidgeot",
+  "player": "Unknown",
+  "event": "Unknown",
+  "format": "Unknown",
+  "cards": {
+    "pokemon": [
+      {
+        "name": "Hoothoot",
+        "count": "4"
+      },
+      {
+        "name": "Noctowl",
+        "count": "3"
+      },
+      {
+        "name": "Charmander",
+        "count": "2"
+      },
+      {
+        "name": "Charmander",
+        "count": "1"
+      },
+      {
+        "name": "Charmeleon",
+        "count": "1"
+      },
+      {
+        "name": "Charizard ex",
+        "count": "2"
+      },
+      {
+        "name": "Wellspring Mask Ogerpon ex",
+        "count": "2"
+      },
+      {
+        "name": "Duskull",
+        "count": "2"
+      },
+      {
+        "name": "Dusclops",
+        "count": "1"
+      },
+      {
+        "name": "Dusknoir",
+        "count": "1"
+      },
+      {
+        "name": "Fan Rotom",
+        "count": "2"
+      },
+      {
+        "name": "Pidgey",
+        "count": "1"
+      },
+      {
+        "name": "Pidgeot ex",
+        "count": "1"
+      },
+      {
+        "name": "Ditto",
+        "count": "1"
+      },
+      {
+        "name": "Fezandipiti ex",
+        "count": "1"
+      },
+      {
+        "name": "Pecharunt ex",
+        "count": "1"
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Dawn",
+        "count": "4"
+      },
+      {
+        "name": "Boss's Orders",
+        "count": "2"
+      },
+      {
+        "name": "Lillie's Determination",
+        "count": "1"
+      },
+      {
+        "name": "Iono",
+        "count": "1"
+      },
+      {
+        "name": "Crispin",
+        "count": "1"
+      },
+      {
+        "name": "Briar",
+        "count": "1"
+      },
+      {
+        "name": "Buddy-Buddy Poffin",
+        "count": "4"
+      },
+      {
+        "name": "Nest Ball",
+        "count": "3"
+      },
+      {
+        "name": "Rare Candy",
+        "count": "3"
+      },
+      {
+        "name": "Ultra Ball",
+        "count": "1"
+      },
+      {
+        "name": "Counter Catcher",
+        "count": "1"
+      },
+      {
+        "name": "Super Rod",
+        "count": "1"
+      },
+      {
+        "name": "Night Stretcher",
+        "count": "1"
+      },
+      {
+        "name": "Sparkling Crystal",
+        "count": "1"
+      },
+      {
+        "name": "Air Balloon",
+        "count": "1"
+      },
+      {
+        "name": "Area Zero Underdepths",
+        "count": "2"
+      }
+    ],
+    "energy": [
+      {
+        "name": "Fire Energy",
+        "count": "5"
+      },
+      {
+        "name": "Water Energy",
+        "count": "1"
+      }
+    ]
+  }
+}

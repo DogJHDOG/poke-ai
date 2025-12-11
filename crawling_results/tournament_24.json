@@ -1,0 +1,146 @@
+[
+  {
+    "rank": "1",
+    "player": "Layton Rumble",
+    "country": "NZ",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "2",
+    "player": "Jordan Palmer",
+    "country": "AU",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": null
+  },
+  {
+    "rank": "3",
+    "player": "Sameer Sangwan",
+    "country": "AU",
+    "deck_name": "Lurantis Tapu Bulu",
+    "list_url": null
+  },
+  {
+    "rank": "4",
+    "player": "Vighnesh Murthy",
+    "country": "NZ",
+    "deck_name": "Espeon Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/2730",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Eevee",
+          "count": "4"
+        },
+        {
+          "name": "Espeon-GX",
+          "count": "3"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Trubbish",
+          "count": "4"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "3"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "2"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "3"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Field Blower",
+          "count": "1"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "8"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "5",
+    "player": "Koopu Smith",
+    "country": "NZ",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "6",
+    "player": "Corey Munro",
+    "country": "AU",
+    "deck_name": "Drampa Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "7",
+    "player": "Norman L",
+    "country": "NZ",
+    "deck_name": "Metagross",
+    "list_url": null
+  },
+  {
+    "rank": "8",
+    "player": "Marcel T",
+    "country": "NZ",
+    "deck_name": "Vikavolt",
+    "list_url": null
+  }
+]

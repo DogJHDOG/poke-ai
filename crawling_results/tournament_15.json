@@ -1,0 +1,2022 @@
+[
+  {
+    "rank": "1",
+    "player": "Pedro Eugenio Torres",
+    "country": "ES",
+    "deck_name": "Volcanion",
+    "list_url": "https://limitlesstcg.com/decks/list/157",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Volcanion-EX",
+          "count": "4"
+        },
+        {
+          "name": "Volcanion",
+          "count": "3"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        },
+        {
+          "name": "Salamence-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Fisherman",
+          "count": "1"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Energy Retrieval",
+          "count": "2"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "2"
+        },
+        {
+          "name": "Scorched Earth",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Pablo Meza",
+    "country": "MX",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/158",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "2"
+        },
+        {
+          "name": "Meowth",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "3",
+    "player": "Kian Amini",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/159",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "1"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "4",
+    "player": "Jesper Eriksen",
+    "country": "DK",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/160",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Switch",
+          "count": "1"
+        },
+        {
+          "name": "Enhanced Hammer",
+          "count": "1"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "3"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "1"
+        },
+        {
+          "name": "Silent Lab",
+          "count": "1"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "5",
+    "player": "Javier Gamboa",
+    "country": "CL",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/161",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "1"
+        },
+        {
+          "name": "Tauros-GX",
+          "count": "1"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "6",
+    "player": "Gustavo Wada",
+    "country": "BR",
+    "deck_name": "Volcanion",
+    "list_url": "https://limitlesstcg.com/decks/list/162",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Volcanion-EX",
+          "count": "4"
+        },
+        {
+          "name": "Volcanion",
+          "count": "3"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        },
+        {
+          "name": "Oranguru",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "N",
+          "count": "1"
+        },
+        {
+          "name": "Fisherman",
+          "count": "1"
+        },
+        {
+          "name": "Pokémon Ranger",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Pokémon Catcher",
+          "count": "3"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "2"
+        },
+        {
+          "name": "Energy Retrieval",
+          "count": "2"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Switch",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "1"
+        },
+        {
+          "name": "Scorched Earth",
+          "count": "3"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Fire Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "7",
+    "player": "Takuya Yoneda",
+    "country": "JP",
+    "deck_name": "Decidueye",
+    "list_url": "https://limitlesstcg.com/decks/list/163",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        },
+        {
+          "name": "Trevenant-EX",
+          "count": "1"
+        },
+        {
+          "name": "Espeon-EX",
+          "count": "1"
+        },
+        {
+          "name": "Mewtwo",
+          "count": "1"
+        },
+        {
+          "name": "Hoothoot",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Team Flare Grunt",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Level Ball",
+          "count": "2"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "8",
+    "player": "Alex Hill",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/164",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "1"
+        },
+        {
+          "name": "Tauros-GX",
+          "count": "1"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        },
+        {
+          "name": "Unown",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "9",
+    "player": "Mees Brenninkmeijer",
+    "country": "NL",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/169",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "2"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "10",
+    "player": "Choong Yewkidd",
+    "country": "MY",
+    "deck_name": "Volcanion",
+    "list_url": null
+  },
+  {
+    "rank": "11",
+    "player": "Andre Bortoni Miranda",
+    "country": "BR",
+    "deck_name": "Jolteon Glaceon Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "12",
+    "player": "Benjamin Martinsen",
+    "country": "NO",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/165",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Switch",
+          "count": "2"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "3"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "3"
+        },
+        {
+          "name": "Silent Lab",
+          "count": "1"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "13",
+    "player": "Mohamad Syahmi Abdul Razak",
+    "country": "MY",
+    "deck_name": "Mega Gardevoir",
+    "list_url": null
+  },
+  {
+    "rank": "14",
+    "player": "Nicolas Galaz",
+    "country": "CL",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "15",
+    "player": "Yogie Surya",
+    "country": "ID",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "16",
+    "player": "Ross Cawthon",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "17",
+    "player": "Jit Min Lim",
+    "country": "SG",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "18",
+    "player": "Sameer Sangwan",
+    "country": "AU",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "19",
+    "player": "Xander Pero",
+    "country": "US",
+    "deck_name": "Mega Gardevoir",
+    "list_url": null
+  },
+  {
+    "rank": "20",
+    "player": "Tito Santoso",
+    "country": "ID",
+    "deck_name": "Xerneas Mega Gardevoir",
+    "list_url": null
+  },
+  {
+    "rank": "21",
+    "player": "Matthew Bray",
+    "country": "AU",
+    "deck_name": "Mega Mewtwo Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "22",
+    "player": "Jonathan Fabrizio Bellucci Lanciano",
+    "country": "AR",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "23",
+    "player": "Tobias Thesing",
+    "country": "DE",
+    "deck_name": "Yveltal Zoroark",
+    "list_url": "https://limitlesstcg.com/decks/list/168",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Yveltal-EX",
+          "count": "3"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Zorua",
+          "count": "2"
+        },
+        {
+          "name": "Zoroark",
+          "count": "2"
+        },
+        {
+          "name": "Zoroark BREAK",
+          "count": "1"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Town Map",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Reverse Valley",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "9"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "24",
+    "player": "Jacob Lesage",
+    "country": "CA",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "25",
+    "player": "Tord Reklev",
+    "country": "NO",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/165",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "2"
+        },
+        {
+          "name": "Switch",
+          "count": "2"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "3"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "3"
+        },
+        {
+          "name": "Silent Lab",
+          "count": "1"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "26",
+    "player": "Isaac Chen Im Sheng",
+    "country": "MY",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "27",
+    "player": "Vighnesh Murthy",
+    "country": "NZ",
+    "deck_name": "Gyarados",
+    "list_url": "https://limitlesstcg.com/decks/list/166",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Magikarp",
+          "count": "4"
+        },
+        {
+          "name": "Gyarados",
+          "count": "3"
+        },
+        {
+          "name": "Remoraid",
+          "count": "1"
+        },
+        {
+          "name": "Octillery",
+          "count": "1"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "Teammates",
+          "count": "2"
+        },
+        {
+          "name": "N",
+          "count": "1"
+        },
+        {
+          "name": "Lysandre",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Dive Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Puzzle of Time",
+          "count": "4"
+        },
+        {
+          "name": "Buddy-Buddy Rescue",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "3"
+        },
+        {
+          "name": "Acro Bike",
+          "count": "2"
+        },
+        {
+          "name": "Level Ball",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Special Charge",
+          "count": "1"
+        },
+        {
+          "name": "Town Map",
+          "count": "1"
+        },
+        {
+          "name": "Lucky Helmet",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "1"
+        },
+        {
+          "name": "Team Magma's Secret Base",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "28",
+    "player": "Philip Schulz",
+    "country": "DE",
+    "deck_name": "Darkrai Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/167",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Trubbish",
+          "count": "2"
+        },
+        {
+          "name": "Garbodor",
+          "count": "2"
+        },
+        {
+          "name": "Yveltal",
+          "count": "1"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Parallel City",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "29",
+    "player": "Alfred Yang",
+    "country": "AU",
+    "deck_name": "Vespiquen",
+    "list_url": null
+  },
+  {
+    "rank": "30",
+    "player": "James Goreing",
+    "country": "AU",
+    "deck_name": "Yveltal",
+    "list_url": null
+  },
+  {
+    "rank": "31",
+    "player": "Athavan Akilan",
+    "country": "MY",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "32",
+    "player": "Gregory May",
+    "country": "AU",
+    "deck_name": "Volcanion",
+    "list_url": null
+  },
+  {
+    "rank": "33",
+    "player": "Shaun Murphy",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "34",
+    "player": "Matthew Masters",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "35",
+    "player": "Kylie Chua",
+    "country": "MY",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "36",
+    "player": "Cedric Gouin",
+    "country": "FR",
+    "deck_name": "Xerneas",
+    "list_url": null
+  },
+  {
+    "rank": "37",
+    "player": "Aaron Van Der Kolk",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "38",
+    "player": "Will Farmilo",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "39",
+    "player": "Michael Pramawat",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": null
+  },
+  {
+    "rank": "40",
+    "player": "Robert Spiller",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "41",
+    "player": "Tin Truong",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "42",
+    "player": "Alexander Bray",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "43",
+    "player": "Tyler Ninomura",
+    "country": "US",
+    "deck_name": "Decidueye Vileplume",
+    "list_url": "https://limitlesstcg.com/decks/list/427",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Oddish",
+          "count": "2"
+        },
+        {
+          "name": "Gloom",
+          "count": "2"
+        },
+        {
+          "name": "Vileplume",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Tauros-GX",
+          "count": "1"
+        },
+        {
+          "name": "Lugia-EX",
+          "count": "1"
+        },
+        {
+          "name": "Jirachi",
+          "count": "1"
+        },
+        {
+          "name": "Beedrill-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Level Ball",
+          "count": "3"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "44",
+    "player": "Brent Tonisson",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "45",
+    "player": "Roland Allen",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "46",
+    "player": "Robin Schulz",
+    "country": "DE",
+    "deck_name": "Darkrai Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/167",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Trubbish",
+          "count": "2"
+        },
+        {
+          "name": "Garbodor",
+          "count": "2"
+        },
+        {
+          "name": "Yveltal",
+          "count": "1"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "4"
+        },
+        {
+          "name": "Nest Ball",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "2"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "2"
+        },
+        {
+          "name": "Parallel City",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "47",
+    "player": "Louis Chi",
+    "country": "NZ",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/3550",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "1"
+        },
+        {
+          "name": "Tauros-GX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "Ninja Boy",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "3"
+        },
+        {
+          "name": "Escape Rope",
+          "count": "3"
+        },
+        {
+          "name": "Fighting Fury Belt",
+          "count": "3"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "2"
+        },
+        {
+          "name": "Silent Lab",
+          "count": "2"
+        },
+        {
+          "name": "Parallel City",
+          "count": "1"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "12"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "48",
+    "player": "Connor Finton",
+    "country": "US",
+    "deck_name": "Mega Gardevoir",
+    "list_url": null
+  },
+  {
+    "rank": "49",
+    "player": "Ryan Bielak",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "50",
+    "player": "Paul Coletta",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "51",
+    "player": "Zach Lesage",
+    "country": "CA",
+    "deck_name": "Darkrai",
+    "list_url": null
+  },
+  {
+    "rank": "52",
+    "player": "Matthias Luppa",
+    "country": "DE",
+    "deck_name": "Yveltal Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "53",
+    "player": "Chris Schreurs",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "54",
+    "player": "Tristan Wagner",
+    "country": "NL",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "55",
+    "player": "Joel Westrup",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "56",
+    "player": "Daniel Li",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "57",
+    "player": "Yong Liang Yap",
+    "country": "SG",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "58",
+    "player": "Carl Larsen",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "59",
+    "player": "Samuel Hough",
+    "country": "US",
+    "deck_name": "Yveltal Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "60",
+    "player": "Kaiwen Cabbabe",
+    "country": "AU",
+    "deck_name": "Mega Gardevoir",
+    "list_url": null
+  },
+  {
+    "rank": "61",
+    "player": "Sam Chen",
+    "country": "US",
+    "deck_name": "Mega Mewtwo Garbodor",
+    "list_url": null
+  },
+  {
+    "rank": "62",
+    "player": "Aaron Stringfellow",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "63",
+    "player": "Angus Johnson",
+    "country": "AU",
+    "deck_name": "",
+    "list_url": null
+  },
+  {
+    "rank": "64",
+    "player": "Joey Ho",
+    "country": "SG",
+    "deck_name": "",
+    "list_url": null
+  }
+]

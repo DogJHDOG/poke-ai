@@ -1,0 +1,858 @@
+[
+  {
+    "rank": "1",
+    "player": "Martin Janous",
+    "country": "CZ",
+    "deck_name": "Mega Rayquaza",
+    "list_url": "https://limitlesstcg.com/decks/list/101",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rayquaza-EX",
+          "count": "2"
+        },
+        {
+          "name": "Rayquaza-EX",
+          "count": "1"
+        },
+        {
+          "name": "M Rayquaza-EX",
+          "count": "3"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "4"
+        },
+        {
+          "name": "Hoopa-EX",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Dragonite-EX",
+          "count": "2"
+        },
+        {
+          "name": "Latios-EX",
+          "count": "1"
+        },
+        {
+          "name": "Mew-EX",
+          "count": "1"
+        },
+        {
+          "name": "Unown",
+          "count": "4"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "2"
+        },
+        {
+          "name": "Mallow",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "N",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Skyla",
+          "count": "1"
+        },
+        {
+          "name": "Olympia",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "Brock's Grit",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "3"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Mega Turbo",
+          "count": "3"
+        },
+        {
+          "name": "Rayquaza Spirit Link",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "4"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "2",
+    "player": "Stéphane Ivanoff",
+    "country": "FR",
+    "deck_name": "Drampa Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/102",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Drampa-GX",
+          "count": "3"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "3"
+        },
+        {
+          "name": "Trubbish",
+          "count": "4"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Altar of the Moone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Rainbow Energy",
+          "count": "1"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "3",
+    "player": "Robin Schulz",
+    "country": "DE",
+    "deck_name": "Darkrai",
+    "list_url": "https://limitlesstcg.com/decks/list/1",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Darkrai-EX",
+          "count": "4"
+        },
+        {
+          "name": "Yveltal",
+          "count": "3"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Sudowoodo",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "4"
+        },
+        {
+          "name": "Pokémon Fan Club",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "2"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Max Elixir",
+          "count": "4"
+        },
+        {
+          "name": "Choice Band",
+          "count": "4"
+        },
+        {
+          "name": "Exp. Share",
+          "count": "4"
+        },
+        {
+          "name": "Altar of the Moone",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Darkness Energy",
+          "count": "15"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "4",
+    "player": "Jindrich Nepevny",
+    "country": "CZ",
+    "deck_name": "Drampa Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/103",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Drampa-GX",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "3"
+        },
+        {
+          "name": "Trubbish",
+          "count": "4"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        },
+        {
+          "name": "Bunnelby",
+          "count": "2"
+        },
+        {
+          "name": "Hoopa",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "3"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Team Flare Grunt",
+          "count": "2"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Delinquent",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Altar of the Moone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "5",
+    "player": "Philipp Leciejewski",
+    "country": "DE",
+    "deck_name": "Raichu Lycanroc",
+    "list_url": "https://limitlesstcg.com/decks/list/104",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Pikachu",
+          "count": "3"
+        },
+        {
+          "name": "Pikachu",
+          "count": "1"
+        },
+        {
+          "name": "Raichu",
+          "count": "4"
+        },
+        {
+          "name": "Rockruff",
+          "count": "3"
+        },
+        {
+          "name": "Lycanroc-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "3"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "2"
+        },
+        {
+          "name": "Dragonite-EX",
+          "count": "1"
+        },
+        {
+          "name": "Giratina",
+          "count": "1"
+        },
+        {
+          "name": "Hoopa",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "3"
+        },
+        {
+          "name": "N",
+          "count": "2"
+        },
+        {
+          "name": "Teammates",
+          "count": "2"
+        },
+        {
+          "name": "Lysandre",
+          "count": "1"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "3"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "3"
+        },
+        {
+          "name": "Trainers' Mail",
+          "count": "2"
+        },
+        {
+          "name": "Special Charge",
+          "count": "2"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Float Stone",
+          "count": "2"
+        },
+        {
+          "name": "Sky Field",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Strong Energy",
+          "count": "2"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "6",
+    "player": "Xavier Delfosse",
+    "country": "CH",
+    "deck_name": "Espeon Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/105",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Eevee",
+          "count": "3"
+        },
+        {
+          "name": "Espeon-GX",
+          "count": "2"
+        },
+        {
+          "name": "Flareon",
+          "count": "1"
+        },
+        {
+          "name": "Trubbish",
+          "count": "4"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "3"
+        },
+        {
+          "name": "Drampa-GX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "Professor Kukui",
+          "count": "1"
+        },
+        {
+          "name": "Pokémon Center Lady",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "1"
+        },
+        {
+          "name": "Super Rod",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Altar of the Moone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "7"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "7",
+    "player": "Alexander Weber",
+    "country": "AT",
+    "deck_name": "Decidueye Ninetales",
+    "list_url": "https://limitlesstcg.com/decks/list/106",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Rowlet",
+          "count": "4"
+        },
+        {
+          "name": "Dartrix",
+          "count": "4"
+        },
+        {
+          "name": "Decidueye-GX",
+          "count": "4"
+        },
+        {
+          "name": "Alolan Vulpix",
+          "count": "3"
+        },
+        {
+          "name": "Alolan Ninetales-GX",
+          "count": "2"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "2"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "1"
+        },
+        {
+          "name": "Espeon-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "3"
+        },
+        {
+          "name": "Lysandre",
+          "count": "2"
+        },
+        {
+          "name": "Brigette",
+          "count": "1"
+        },
+        {
+          "name": "Skyla",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "1"
+        },
+        {
+          "name": "Revitalizer",
+          "count": "1"
+        },
+        {
+          "name": "Rescue Stretcher",
+          "count": "1"
+        },
+        {
+          "name": "Special Charge",
+          "count": "1"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Choice Band",
+          "count": "2"
+        },
+        {
+          "name": "Forest of Giant Plants",
+          "count": "4"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Grass Energy",
+          "count": "3"
+        }
+      ]
+    }
+  },
+  {
+    "rank": "8",
+    "player": "Patrick Landis",
+    "country": "CH",
+    "deck_name": "Drampa Garbodor",
+    "list_url": "https://limitlesstcg.com/decks/list/107",
+    "cards": {
+      "pokemon": [
+        {
+          "name": "Drampa-GX",
+          "count": "3"
+        },
+        {
+          "name": "Tapu Lele-GX",
+          "count": "3"
+        },
+        {
+          "name": "Trubbish",
+          "count": "4"
+        },
+        {
+          "name": "Garbodor",
+          "count": "3"
+        },
+        {
+          "name": "Garbodor",
+          "count": "1"
+        },
+        {
+          "name": "Shaymin-EX",
+          "count": "1"
+        }
+      ],
+      "trainers": [
+        {
+          "name": "Professor Sycamore",
+          "count": "4"
+        },
+        {
+          "name": "N",
+          "count": "4"
+        },
+        {
+          "name": "Lysandre",
+          "count": "3"
+        },
+        {
+          "name": "Pokémon Fan Club",
+          "count": "1"
+        },
+        {
+          "name": "Hex Maniac",
+          "count": "1"
+        },
+        {
+          "name": "VS Seeker",
+          "count": "4"
+        },
+        {
+          "name": "Ultra Ball",
+          "count": "4"
+        },
+        {
+          "name": "Field Blower",
+          "count": "2"
+        },
+        {
+          "name": "Super Rod",
+          "count": "2"
+        },
+        {
+          "name": "Float Stone",
+          "count": "3"
+        },
+        {
+          "name": "Choice Band",
+          "count": "3"
+        },
+        {
+          "name": "Altar of the Moone",
+          "count": "2"
+        }
+      ],
+      "energy": [
+        {
+          "name": "Psychic Energy",
+          "count": "6"
+        },
+        {
+          "name": "Double Colorless Energy",
+          "count": "4"
+        },
+        {
+          "name": "Rainbow Energy",
+          "count": "2"
+        }
+      ]
+    }
+  }
+]
